@@ -1,0 +1,11 @@
+{
+  "name": "folio",
+  "version": "1.0.0",
+  "description": "A four-page portfolio site with one shared header and footer, three projects with small, quick screenshots, its own title and description on every page, and a 404 page.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "check": "node check.mjs"
+  }
+}
